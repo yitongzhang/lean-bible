@@ -194,11 +194,9 @@ The complete report, with the proof term for each fault, is
 locator when the last theorem checks
 ([Bible/Certificate.lean](Bible/Certificate.lean)).
 
-<details>
-<summary>Kernel verification trace for <code>ezra2_does_not_balance</code> (animated)</summary>
-<br>
+Kernel verification trace for `ezra2_does_not_balance`:
+
 <img src="https://media.giphy.com/media/Vuw9m5wXviFIQ/giphy.gif" alt="Kernel verification trace" width="480">
-</details>
 
 ## Reproduce
 
