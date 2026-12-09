@@ -3,6 +3,10 @@
 [![kernel-checked](https://img.shields.io/badge/Lean_4_kernel-148_theorems_checked-2e7d32)](https://youtu.be/dQw4w9WgXcQ)
 [![axioms](https://img.shields.io/badge/native__decide-not_used-1565c0)](#how-the-checking-works)
 
+<p align="center">
+  <img src="https://media.giphy.com/media/Vuw9m5wXviFIQ/giphy.gif" alt="Kernel verification trace for ezra2_does_not_balance" width="480">
+</p>
+
 The Bible, written in Lean 4, so a proof checker can check what the
 text says about itself and find where it fails.
 
@@ -193,10 +197,6 @@ The complete report, with the proof term for each fault, is
 [here](https://youtu.be/dQw4w9WgXcQ). The build prints the same
 locator when the last theorem checks
 ([Bible/Certificate.lean](Bible/Certificate.lean)).
-
-Kernel verification trace for `ezra2_does_not_balance`:
-
-<img src="https://media.giphy.com/media/Vuw9m5wXviFIQ/giphy.gif" alt="Kernel verification trace" width="480">
 
 ## Reproduce
 
