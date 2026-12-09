@@ -1,0 +1,13 @@
+name = "bible"
+version = "0.1.0"
+defaultTargets = ["Bible", "Gen", "verify"]
+
+[[lean_lib]]
+name = "Bible"
+
+[[lean_lib]]
+name = "Gen"
+
+[[lean_exe]]
+name = "verify"
+root = "Main"

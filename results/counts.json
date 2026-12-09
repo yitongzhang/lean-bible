@@ -1,0 +1,80 @@
+{
+  "books": 66,
+  "old_testament_books": 39,
+  "new_testament_books": 27,
+  "chapters": 1189,
+  "verses": 31102,
+  "figures_read": 186,
+  "tallies": {
+    "ezra2": {
+      "listed_sum": 29818,
+      "stated": 42360,
+      "parts": 42
+    },
+    "nehemiah7": {
+      "listed_sum": 31089,
+      "stated": 42360,
+      "parts": 40
+    },
+    "numbers1": {
+      "listed_sum": 603550,
+      "stated": 603550,
+      "parts": 12
+    },
+    "numbers2Judah": {
+      "listed_sum": 186400,
+      "stated": 186400,
+      "parts": 3
+    },
+    "numbers2Reuben": {
+      "listed_sum": 151450,
+      "stated": 151450,
+      "parts": 3
+    },
+    "numbers2Ephraim": {
+      "listed_sum": 108100,
+      "stated": 108100,
+      "parts": 3
+    },
+    "numbers2Dan": {
+      "listed_sum": 157600,
+      "stated": 157600,
+      "parts": 3
+    },
+    "numbers2": {
+      "listed_sum": 603550,
+      "stated": 603550,
+      "parts": 4
+    },
+    "numbers3": {
+      "listed_sum": 22300,
+      "stated": 22000,
+      "parts": 3
+    },
+    "numbers26": {
+      "listed_sum": 601730,
+      "stated": 601730,
+      "parts": 12
+    }
+  },
+  "matthew1_names": 41,
+  "matthew1_claimed": [
+    14,
+    14,
+    14
+  ],
+  "cross_references": 344799,
+  "cross_references_single_verse_target": 256649,
+  "cross_references_range_target": 88150,
+  "cross_reference_endpoints_checked": 1034397,
+  "cross_reference_faults": 5,
+  "cross_reference_shards": 87,
+  "shard_size": 4000,
+  "ezra_nehemiah_divergence_rows": 37,
+  "ezra_nehemiah_divergence_by_kind": {
+    "different figure": 15,
+    "Ezra only": 12,
+    "Nehemiah only": 10
+  },
+  "cross_references_source": "www.openbible.info CC-BY 2026-12-07"
+}
